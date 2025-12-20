@@ -1,12 +1,4 @@
-# test_purchase_analyzer.py
-
-from purchase_analyzer import (
-    read_purchases,
-    count_errors,
-    total_spent,
-    spent_by_category,
-    top_n_expensive
-)
+from purchase_analyzer import (read_purchases,count_errors,total_spent,spent_by_category,top_n_expensive)
 
 twst = "purchases.txt"
 
